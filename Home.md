@@ -1,19 +1,29 @@
 **Produktname: TAGMASTER**
 
-**Rollen:**
-Product Owner: Valeria, Felix
-Backend: Felix, Atilla, Valeria, Rick
-Frontend: Rumky, Theo, Berkan, Nili, Rick
-DevOps: Felix
-QA: Rick
+## 1. **Rollen:**
 
-**Development**
+**Product Owner:** Valeria, Felix
+
+**Backend:** Felix, Atilla, Valeria, Rick
+
+**Frontend:** Rumky, Theo, Berkan, Nili, Rick
+
+**DevOps:** Felix
+
+**QA:** Rick
+
+## 2. **Development**
+
 **Backend und Database:** Beego, Firebase
+
 **Frontend:** React
 
-**Projektmanagement**
+## 3. **Projektmanagement**
+
 GitHub: 
 
-**Kommunikation**
+## 4. **Kommunikation**
+
 Telegram
+
 Zoom
