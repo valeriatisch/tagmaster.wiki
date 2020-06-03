@@ -20,7 +20,7 @@
 
 ## 3. **Projektmanagement**
 
-GitHub: 
+GitHub: https://github.com/valeriatisch/tagmaster
 
 ## 4. **Kommunikation**
 
